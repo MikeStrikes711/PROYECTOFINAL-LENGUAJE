@@ -213,7 +213,8 @@ body {
 }
 
 /* BANNER DE OFERTAS */
-.ofertas-1, .videopresentacion {
+.ofertas-1,
+.videopresentacion {
     background: linear-gradient(180deg, var(--color-metal-oscuro), var(--color-metal-medio) 55%, var(--color-metal-oscuro));
     border-top: 2px solid var(--color-cromo-brillo);
     border-bottom: 2px solid var(--color-azul-hielo);
@@ -224,24 +225,26 @@ body {
     margin-bottom: 2%;
 }
 
-.ofertas-1 h1, .videopresentacion h1 {
+.ofertas-1 h1,
+.videopresentacion h1 {
     color: var(--color-azul-hielo);
     margin-top: 0;
     text-shadow: 0 2px 5px var(--color-bisel-sombra);
 }
 
-.ofertas-1 p, .videopresentacion p {
+.ofertas-1 p,
+.videopresentacion p {
     color: var(--color-texto-hielo);
 }
 
-.video-titan
-{
+.video-titan {
     width: clamp(10%, 60%, 100%);
     height: auto;
     max-height: 100%;
     margin-left: 15%;
     margin-right: 15%
 }
+
 /* CUERPO PRINCIPAL Y TARJETAS */
 .main {
     margin-left: 15%;
@@ -256,7 +259,8 @@ body {
     text-shadow: 0 1px 3px var(--color-bisel-sombra);
 }
 
-.producto-destacado, .producto{
+.producto-destacado,
+.producto {
     display: inline-block;
     vertical-align: middle;
     width: 270px;
@@ -271,11 +275,13 @@ body {
     margin: 8px;
 }
 
-.producto-destacado:hover, .producto:hover {
+.producto-destacado:hover,
+.producto:hover {
     border-color: var(--color-azul-hielo);
 }
 
-.producto-destacado a, .producto a {
+.producto-destacado a,
+.producto a {
     display: block;
     color: var(--color-enlace-hardware);
     font-weight: bold;
@@ -288,7 +294,8 @@ body {
     text-decoration: underline;
 }
 
-.producto-destacado p, .producto p {
+.producto-destacado p,
+.producto p {
     color: var(--color-texto-oscuro);
     margin: 6px 0 0 0;
 }
@@ -298,6 +305,7 @@ body {
     max-height: 150px;
     box-shadow: 0 4px 6px var(--color-bisel-sombra);
 }
+
 /* LOGOS DE PATROCINADORES */
 
 .logos {
@@ -465,13 +473,13 @@ body {
     padding: 10px;
 }
 
-.ficha-datos h1{
+.ficha-datos h1 {
     margin: 0 0 12px 0;
     font-size: 24px;
     color: #222222;
 }
 
-.ficha-datos li{
+.ficha-datos li {
     color: #222222;
 }
 
@@ -561,7 +569,8 @@ body {
 
 .contacto-caja {
     display: flex;
-    flex-wrap: wrap;    /* para dividir la caja en dos mitades*/
+    flex-wrap: wrap;
+    /* para dividir la caja en dos mitades*/
     gap: 24px;
     max-width: 900px;
     margin: 24px auto;
@@ -656,6 +665,6 @@ body {
     color: #7a1c1c;
 }
 
-.contacto-form input:invalid:not(:placeholder-shown) + .mensaje-error {
+.contacto-form input:invalid:not(:placeholder-shown)+.mensaje-error {
     display: block;
 }
