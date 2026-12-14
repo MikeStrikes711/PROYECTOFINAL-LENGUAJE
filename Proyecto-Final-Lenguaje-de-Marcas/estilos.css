@@ -213,8 +213,8 @@ body {
 }
 
 /* BANNER DE OFERTAS */
-.ofertas-1 {
-    background: linear-gradient(180deg, var(--color-metal-medio), var(--color-metal-oscuro) 55%, var(--color-azul-profundo));
+.ofertas-1, .videopresentacion {
+    background: linear-gradient(180deg, var(--color-metal-oscuro), var(--color-metal-medio) 55%, var(--color-metal-oscuro));
     border-top: 2px solid var(--color-cromo-brillo);
     border-bottom: 2px solid var(--color-azul-hielo);
     box-shadow: 0 6px 14px var(--color-bisel-sombra);
@@ -224,16 +224,24 @@ body {
     margin-bottom: 2%;
 }
 
-.ofertas-1 h1 {
+.ofertas-1 h1, .videopresentacion h1 {
     color: var(--color-azul-hielo);
     margin-top: 0;
     text-shadow: 0 2px 5px var(--color-bisel-sombra);
 }
 
-.ofertas-1 p {
+.ofertas-1 p, .videopresentacion p {
     color: var(--color-texto-hielo);
 }
 
+.video-titan
+{
+    width: clamp(10%, 60%, 100%);
+    height: auto;
+    max-height: 100%;
+    margin-left: 15%;
+    margin-right: 15%
+}
 /* CUERPO PRINCIPAL Y TARJETAS */
 .main {
     margin-left: 15%;
