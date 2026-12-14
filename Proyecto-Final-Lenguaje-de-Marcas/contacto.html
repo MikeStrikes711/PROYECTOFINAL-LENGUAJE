@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="estilos.css">
     <title>CONTACTO | Super Komputer</title>
 </head>
+
 <body>
     <header class="menu">
         <div class="linea-1">
@@ -26,12 +28,13 @@
             </nav>
         </div>
     </header>
-    
+
     <main class="main">
         <div class="contacto-caja">
             <div class="contacto-info">
                 <h1>Atención al Cliente y Soporte Técnico</h1>
-                <p>¿Tienes dudas sobre compatibilidad de sockets, memorias o el estado de tu pedido? Escríbenos o visítanos en nuestra tienda física.</p>
+                <p>¿Tienes dudas sobre compatibilidad de sockets, memorias o el estado de tu pedido? Escríbenos o
+                    visítanos en nuestra tienda física.</p>
 
                 <ul class="contacto-datos">
                     <li><b>Dirección:</b> C/ Juan Potaje, 42 - Polígono la Palmilla</li>
@@ -41,7 +44,8 @@
                 </ul>
 
                 <div class="contacto-aviso">
-                    <b>Nota sobre RMA y garantías:</b> Para tramitar una devolución o garantía, indica siempre el número de factura y el modelo exacto del componente.
+                    <b>Nota sobre RMA y garantías:</b> Para tramitar una devolución o garantía, indica siempre el número
+                    de factura y el modelo exacto del componente.
                 </div>
             </div>
 
@@ -49,11 +53,13 @@
                 <h2>Formulario de Consulta</h2>
                 <form method="post">
                     <label for="nombre">Nombre completo:</label>
-                    <input id="nombre" type="text" name="nombre" placeholder="Ej. John Doe" pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñÜü\s]+$" required>
+                    <input id="nombre" type="text" name="nombre" placeholder="Ej. John Doe"
+                        pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñÜü\s]+$" required>
                     <span class="mensaje-error">Nombre no válido: solo se permiten letras (sin números).</span>
 
                     <label for="email">Correo electrónico:</label>
-                    <input id="email" type="email" name="email" placeholder="usuario@dominio.es" pattern="^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$" required>
+                    <input id="email" type="email" name="email" placeholder="usuario@dominio.es"
+                        pattern="^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$" required>
                     <span class="mensaje-error">Correo no válido: debe seguir la estructura xxxxx@xxxx.xx</span>
 
                     <label for="motivo">Motivo de la consulta:</label>
@@ -66,7 +72,8 @@
                     </select>
 
                     <label for="mensaje">Mensaje:</label>
-                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu consulta..." required></textarea>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu consulta..."
+                        required></textarea>
 
                     <button type="submit" class="boton-naranja">Enviar consulta</button>
                 </form>
@@ -86,4 +93,5 @@
         </div>
     </footer>
 </body>
+
 </html>
