@@ -1,29 +1,29 @@
 :root {
     /* Paleta metálica y azul (principal) */
-    --color-fondo-base: #1b222c;
-    --color-fondo-gradiente: #2b3646;
+    --color-fondo-base: #E4DDD3;
+    --color-fondo-gradiente: #D4C9B9;
 
     /* Metales y cromo (secundaria) */
-    --color-metal-oscuro: #161a20;
-    --color-metal-medio: #475261;
-    --color-metal-claro: #8d99a8;
-    --color-cromo-brillo: #dce5ef;
-    --color-bisel-luz: rgba(255, 255, 255, 0.28);
-    --color-bisel-sombra: rgba(0, 0, 0, 0.65);
+    --color-metal-oscuro: #E9E5DF;
+    --color-metal-medio: #B8AD9E;
+    --color-metal-claro: #726657;
+    --color-cromo-brillo: #231A10;
+    --color-bisel-luz: rgba(0, 0, 0, 0.28);
+    --color-bisel-sombra: rgba(255, 255, 255, 0.65);
 
     /* Acentos azul hielo eléctrico */
-    --color-azul-profundo: #0c2d57;
-    --color-azul-electrico: #1d6fd8;
-    --color-azul-hielo: #7dd3fc;
-    --color-azul-brillo-suave: #bae6fd;
+    --color-azul-profundo: #F3D2A8;
+    --color-azul-electrico: #E29027;
+    --color-azul-hielo: #822C03;
+    --color-azul-brillo-suave: #451902;
 
     /* Cajas y tipografía */
-    --color-tarjeta-bg: #eef2f6;
-    --color-tarjeta-borde: #64748b;
-    --color-texto-claro: #f1f5f9;
-    --color-texto-hielo: #e0f2fe;
-    --color-texto-oscuro: #0f172a;
-    --color-enlace-hardware: #0f4c9c;
+    --color-tarjeta-bg: #110D09;
+    --color-tarjeta-borde: #9B8B74;
+    --color-texto-claro: #0E0A06;
+    --color-texto-hielo: #1F0D01;
+    --color-texto-oscuro: #F0E8D5;
+    --color-enlace-hardware: #F0B363;
 }
 
 * {
