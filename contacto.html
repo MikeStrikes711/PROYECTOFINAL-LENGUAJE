@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>CONTACTO | Super Komputer</title>
+</head>
+
+<body>
+    <header class="menu">
+        <div class="linea-1">
+            <img src="/img/logo.png" alt="MiKomputer" style="width: auto; height: 50px">
+            <form class="buscador" method="post">
+                <label for="buscar" class="buscar-texto">Buscar</label>
+                <input id="buscar" type="text" name="buscar" placeholder="Buscar productos...">
+                <button type="submit">🔎︎</button>
+            </form>
+            <a class="login-link" href="">Iniciar sesión</a>
+        </div>
+        <div class="linea-2">
+            <nav>
+                <a class="botones-menu" href="index.html">Inicio</a>
+                <a class="botones-menu" href="">Ofertas</a>
+                <a class="botones-menu" href="catalogo.html">Catálogo</a>
+                <a class="botones-menu" href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="contacto-caja">
+            <div class="contacto-info">
+                <h1>Atención al Cliente y Soporte Técnico</h1>
+                <p>¿Tienes dudas sobre compatibilidad de sockets, memorias o el estado de tu pedido? Escríbenos o
+                    visítanos en nuestra tienda física.</p>
+
+                <ul class="contacto-datos">
+                    <li><b>Dirección:</b> C/ Juan Potaje, 42 - Polígono la Palmilla</li>
+                    <li><b>Teléfono SAT / Pedidos:</b> 902 123 456</li>
+                    <li><b>Correo electrónico:</b> info@superkomputer.es</li>
+                    <li><b>Horario tienda:</b> Lunes a Viernes de 10:00 a 14:00 y de 17:00 a 20:30</li>
+                </ul>
+
+                <div class="contacto-aviso">
+                    <b>Nota sobre RMA y garantías:</b> Para tramitar una devolución o garantía, indica siempre el número
+                    de factura y el modelo exacto del componente.
+                </div>
+            </div>
+
+            <div class="contacto-form">
+                <h2>Formulario de Consulta</h2>
+                <form method="post">
+                    <label for="nombre">Nombre completo:</label>
+                    <input id="nombre" type="text" name="nombre" placeholder="Ej. John Doe"
+                        pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñÜü\s]+$" required>
+                    <span class="mensaje-error">Nombre no válido: solo se permiten letras (sin números).</span>
+
+                    <label for="email">Correo electrónico:</label>
+                    <input id="email" type="email" name="email" placeholder="usuario@dominio.es"
+                        pattern="^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$" required>
+                    <span class="mensaje-error">Correo no válido: debe seguir la estructura xxxxx@xxxx.xx</span>
+
+                    <label for="motivo">Motivo de la consulta:</label>
+                    <select id="motivo" name="motivo">
+                        <option value="consulta">Consulta sobre producto / compatibilidad</option>
+                        <option value="pedido">Estado de mi pedido</option>
+                        <option value="rma">Garantía / Servicio Técnico (RMA)</option>
+                        <option value="presupuesto">Presupuesto PC a medida</option>
+                        <option value="otros">Otros</option>
+                    </select>
+
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu consulta..."
+                        required></textarea>
+
+                    <button type="submit" class="boton-naranja">Enviar consulta</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-copy">
+            <p>© 1999–2011 Super Komputer. Todos los derechos reservados.</p>
+            <div class="footer-leg">
+                <a href="">Aviso legal y LSSI-CE</a>
+                <a href="">Política de privacidad</a>
+                <a href="">Mapa del sitio</a>
+                <a href="">Trabaja con nosotros</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
